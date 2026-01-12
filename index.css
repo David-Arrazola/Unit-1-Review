@@ -1,0 +1,65 @@
+body {
+  background-color: darksalmon;
+  margin: 0%;
+  height: 100%;
+}
+
+header {
+  display: grid;
+  /* Splitting header into 3 columns, each column gets 1 fraction
+  from total of three columns. 1 + 1 + 1= 3. Each is 1/3*/
+  grid-template-columns: repeat(3, 1fr);
+  background-color: orange;
+}
+
+header > img {
+  padding: 10px;
+  border-radius: 100px;
+  size: 160px;
+}
+
+header > h2 {
+  background-color: aliceblue;
+  border-color: black;
+  border-width: 5px;
+  border-style: solid;
+  width: fit-content;
+  height: fit-content;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+Nav {
+  display: grid;
+  grid-template-columns: repeat(4, 60px);
+  padding: 5px;
+  justify-content: end;
+}
+
+/* If MAX-WIDTH of screen is 450px or less, then "display: none" */
+@media (max-width: 450px) {
+  header > nav {
+    display: none;
+  }
+}
+
+body {
+}
+
+main {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  border-style: solid;
+}
+
+main > #reservation {
+  grid-column: 1/2;
+  grid-row: 2/3;
+}
+
+main > #help {
+  grid-column: 2/3;
+  grid-row: 2/3;
+}
