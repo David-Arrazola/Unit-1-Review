@@ -4,21 +4,23 @@ body {
   height: 100%;
 }
 
-header {
+#header-1 {
   display: grid;
-  /* Splitting header into 3 columns, each column gets 1 fraction
-  from total of three columns. 1 + 1 + 1= 3. Each is 1/3*/
-  grid-template-columns: repeat(3, 1fr);
+  /*making 3 columns of   */
+  grid-template-columns: repeat(3, auto);
+  justify-content: space-between;
+  grid-auto-rows: auto;
   background-color: orange;
+  align-items: center;
 }
 
-header > img {
+#header-1 > img {
   padding: 10px;
   border-radius: 100px;
   size: 160px;
 }
 
-header > h2 {
+#header-1 > h1 {
   background-color: aliceblue;
   border-color: black;
   border-width: 5px;
@@ -28,14 +30,32 @@ header > h2 {
   padding-left: 20px;
   padding-right: 20px;
   padding-top: 10px;
-  padding-bottom: 10px;
+  padding-bottom: 5px;
+}
+
+#header-1 > button {
+  width: 100px;
+  height: 50px;
+  background-color: aliceblue;
+  border-color: black;
+  border-width: 3px;
+  border-radius: 20px;
+  padding: 5px;
+}
+
+#header-2 {
+  display: grid;
+  border-style: solid;
+  border-color: black;
+  border-width: 2px;
+  background-color: orange;
 }
 
 Nav {
   display: grid;
-  grid-template-columns: repeat(4, 60px);
+  grid-template-columns: repeat(4, 5rem);
   padding: 5px;
-  justify-content: end;
+  justify-content: center;
 }
 
 /* If MAX-WIDTH of screen is 450px or less, then "display: none" */
@@ -45,21 +65,31 @@ Nav {
   }
 }
 
-body {
+main > img {
+  width: 100%;
 }
 
-main {
+#bedroom-1 {
+  background-color: aliceblue;
+}
+
+#rooms {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  border-style: solid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: auto;
 }
 
-main > #reservation {
+#rooms > #bedroom-1 {
+  grid-row: 2/3;
   grid-column: 1/2;
-  grid-row: 2/3;
 }
 
-main > #help {
-  grid-column: 2/3;
+#rooms > #bedroom-2 {
   grid-row: 2/3;
+  grid-column: 2/3;
+}
+
+#rooms > #bedroom-3 {
+  grid-row: 2/3;
+  grid-column: 3/4;
 }
